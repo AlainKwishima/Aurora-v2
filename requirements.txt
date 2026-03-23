@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+seaborn
+customtkinter
+pillow
+fastapi
+uvicorn[standard]
+requests

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+app_plots/
+secrets.local.json
+credentials.json
+backend/credentials.json
+
+web-dashboard/node_modules/
+web-dashboard/dist/
+web-dashboard/.vite/
+web-dashboard/.env.local

@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Defaults to dark to avoid flash before React applies theme class. */
+  color-scheme: dark;
+
+  /* Semantic tokens (overridden by theme classes) */
+  --bg: 12 13 16;
+  --panel: 17 19 24;
+  --panel-2: 21 24 30;
+  --border: 34 38 48;
+  --text: 232 234 238;
+  --muted: 152 161 176;
+  --accent: 124 156 255;
+
+  /* Flight rule / operator accents (fixed across themes) */
+  --blue: 124 156 255;
+  --amber: 230 170 80;
+  --red: 214 88 88;
+  --green: 124 196 146;
+}
+
+html.theme-dark {
+  color-scheme: dark;
+}
+
+html.theme-light {
+  color-scheme: light;
+  --bg: 246 247 249;
+  --panel: 255 255 255;
+  --panel-2: 244 246 250;
+  --border: 214 220 229;
+  --text: 18 22 29;
+  --muted: 89 99 112;
+  --accent: 44 96 222;
+}
+
+html,
+body {
+  height: 100%;
+  background: rgb(var(--bg));
+  color: rgb(var(--text));
+  font-family: Inter, ui-sans-serif, system-ui, Segoe UI, Roboto, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  height: 100%;
+}
+
+::selection {
+  background: rgb(var(--accent) / 0.25);
+}
+
+/* Subtle scrollbars for desktop operators */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(var(--border)) rgb(var(--bg));
+}
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+*::-webkit-scrollbar-thumb {
+  background: rgb(var(--border));
+  border-radius: 999px;
+}
+*::-webkit-scrollbar-track {
+  background: rgb(var(--bg));
+}
